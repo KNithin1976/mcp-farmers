@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "farmer-assistant": {
+      "command": "python",
+      "args": ["/absolute/path/to/farmer_mcp/server.py"]
+    }
+  }
+}
